@@ -1,0 +1,17 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilados y temporales
+bin/
+obj/
+Debug/
+Release/
+*.log
+*.tmp
+
+# Configuración local
+appsettings.Development.json
